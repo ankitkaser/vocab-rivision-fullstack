@@ -1,0 +1,141 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+
+h1 {
+  font-size: 1rem;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Oswald:wght@200..700&display=swap');
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+#root{
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(45deg, rgba(34,53,195,1) 0%, rgba(253,45,45,1) 100%);
+}
+.center{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cardlayout{
+  /* min-width: 350px; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: stretch;
+  max-width: fit-content;
+  padding: 10px 30px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(143,240,215,1) 0%, rgba(255,255,255,1) 100%);
+  border-radius: 14px;
+}
+.main-title{
+  font-family: "Oswald", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: white;
+  padding: 10px 40px ;
+}
+.vocab{
+  font-family: "Libre Baskerville", serif;
+  font-weight: 900;
+  font-size: 35px;
+  font-style: normal;
+  color: rgb(0, 0, 65);
+}
+.vocab-input{
+  background-color: transparent;
+  border: none;
+  height: 100%;
+  font-size: 1.25rem;
+  width: 90%;
+  color: green;
+  font-weight: 600;
+  margin-left: 5px;
+  outline: none;
+}
+
+.input-wrapper{
+  background-color: #fff;
+  display: flex;
+  width: 100%;
+  border-radius: 10px;
+  height: 2.5rem;
+  padding: 0 8px;
+  box-shadow: 0px 0px 8px #1e1e1e;
+  margin: auto;
+}
+button{
+  background-color: black;
+  color: white;
+}
+.togglebtn{
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+.marks-container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: max-content;
+}
+.round-marks{
+  width: 100px;
+  height: 100px;
+  background-color: #fff;
+  border-radius: 50%;
+  border: solid #76c1ad;
+}
+.active{
+  width: 30%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+
+.t-marks{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.cross-img{
+  width: 30px;
+}
+
+.tm{
+  margin-top: 10px;
+  color: black;
+  font-size: 1.5rem;
+}
